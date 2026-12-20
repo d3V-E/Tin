@@ -1,3 +1,11 @@
 [gd_scene format=3 uid="uid://ok8xmhix1st7"]
 
+[ext_resource type="PackedScene" uid="uid://bll51w23rmgh0" path="res://scenes/charecter.tscn" id="1_hqkbj"]
+
 [node name="Map #1" type="Node2D" unique_id=1610275972]
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=24060893]
+color = Color(0.22745098, 0.2509804, 0.3529412, 1)
+
+[node name="CharacterBody2D" parent="." unique_id=1157072990 instance=ExtResource("1_hqkbj")]
+position = Vector2(576, 325)

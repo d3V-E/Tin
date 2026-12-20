@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bll51w23rmgh0"]
+
+[ext_resource type="Script" uid="uid://c3wuxscdfntfj" path="res://scripts/movement.gd" id="1_pbeld"]
+[ext_resource type="Texture2D" uid="uid://dl5xfjkk0m3sv" path="res://scenes/Placeholder.png" id="2_6xpn2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ei6bp"]
+size = Vector2(32, 32)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1157072990]
+script = ExtResource("1_pbeld")
+
+[node name="Placeholder" type="Sprite2D" parent="." unique_id=118579054]
+position = Vector2(335, 207)
+texture = ExtResource("2_6xpn2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=699775538]
+position = Vector2(335, 207)
+shape = SubResource("RectangleShape2D_ei6bp")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1798776062]
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
