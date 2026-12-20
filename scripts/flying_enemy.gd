@@ -7,7 +7,7 @@ extends CharacterBody2D
 var player: Node2D = null
 
 func _ready():
-	player = get_tree().get_first_node_in_group("player")
+	player = get_parent().get_node("player")
 
 func _physics_process(delta: float):
 	if player == null:
@@ -31,3 +31,10 @@ func _physics_process(delta: float):
 		$Placeholder.flip_h = (dx < 0)
 	
 	move_and_slide()
+
+
+
+
+func _on_area_2d_body_entered(body: Node2D):
+	if body.name == "player":
+		get_tree().reload_current_scene()

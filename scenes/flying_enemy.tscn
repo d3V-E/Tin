@@ -6,13 +6,24 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ei6bp"]
 size = Vector2(32, 32)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_visbf"]
+size = Vector2(32, 32)
+
 [node name="flying enemy" type="CharacterBody2D" unique_id=1600585803]
 script = ExtResource("1_fgwew")
 
 [node name="Placeholder" type="Sprite2D" parent="." unique_id=304489013]
-position = Vector2(504, 215)
+position = Vector2(16, 16)
 texture = ExtResource("2_c4a5w")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1336216818]
-position = Vector2(504, 215)
+position = Vector2(16, 16)
 shape = SubResource("RectangleShape2D_ei6bp")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1527790269]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1857097421]
+position = Vector2(16, 16)
+shape = SubResource("RectangleShape2D_visbf")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

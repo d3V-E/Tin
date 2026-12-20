@@ -13,14 +13,16 @@ size = Vector2(32, 32)
 script = ExtResource("1_md0e3")
 
 [node name="Placeholder" type="Sprite2D" parent="." unique_id=554048284]
-position = Vector2(283, 234)
+position = Vector2(16, 16)
 texture = ExtResource("1_7p1mj")
 
 [node name="Collision" type="CollisionShape2D" parent="." unique_id=318211364]
-position = Vector2(283, 234)
+position = Vector2(16, 16)
 shape = SubResource("RectangleShape2D_ei6bp")
 
 [node name="Area2D" type="Area2D" parent="Collision" unique_id=2025135990]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/Area2D" unique_id=73679090]
 shape = SubResource("RectangleShape2D_visbf")
+
+[connection signal="body_entered" from="Collision/Area2D" to="." method="_on_area_2d_body_entered"]
