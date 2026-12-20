@@ -7,5 +7,8 @@
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=24060893]
 color = Color(0.22745098, 0.2509804, 0.3529412, 1)
 
-[node name="CharacterBody2D" parent="." unique_id=1157072990 instance=ExtResource("1_hqkbj")]
-position = Vector2(576, 325)
+[node name="player" parent="." unique_id=1157072990 instance=ExtResource("1_hqkbj")]
+position = Vector2(401, 198)
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1377430511]
+format = 2
